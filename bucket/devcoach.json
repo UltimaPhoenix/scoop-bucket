@@ -1,0 +1,26 @@
+{
+  "version": "2.8.0",
+  "description": "Progressive technical coach for AI coding agents — the devcoach MCP server + CLI (Claude Code, Claude Desktop, Gemini CLI, Codex CLI)",
+  "homepage": "https://ultimaphoenix.github.io/dev-coach/",
+  "license": "AGPL-3.0-only",
+  "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v2.8.0/devcoach-2.8.0-standalone.zip",
+  "hash": "05dfe61ee7d0b681375f6b64b80896a21a3b7f6b173dbf88fcce4459aadc46fb",
+  "depends": "nodejs-lts",
+  "bin": "devcoach.cmd",
+  "checkver": {
+    "github": "https://github.com/UltimaPhoenix/dev-coach"
+  },
+  "autoupdate": {
+    "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v$version/devcoach-$version-standalone.zip",
+    "hash": {
+      "url": "$baseurl/SHASUMS256.txt"
+    }
+  },
+  "notes": [
+    "Connect your agents with:  devcoach install",
+    "devcoach registers hooks, an MCP server and a skill in your agents' config files. Scoop",
+    "cannot undo that on uninstall, so before `scoop uninstall devcoach` run:",
+    "  devcoach uninstall            # Claude Code + Claude Desktop (--all: also Gemini/Codex)",
+    "  devcoach uninstall --data     # also delete ~\\.devcoach (lessons, profile, notebook)"
+  ]
+}
