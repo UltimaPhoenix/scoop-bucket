@@ -1,10 +1,10 @@
 {
-  "version": "2.12.0",
+  "version": "2.12.1",
   "description": "Progressive technical coach for AI coding agents — the devcoach MCP server + CLI (Claude Code, Claude Desktop, Gemini CLI, Codex CLI)",
   "homepage": "https://ultimaphoenix.github.io/dev-coach/",
   "license": "AGPL-3.0-only",
-  "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v2.12.0/devcoach-2.12.0-standalone.zip",
-  "hash": "50664c0d511b299168fdf509411ba7d711e49fda914f7fe8c1557c746d43c225",
+  "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v2.12.1/devcoach-2.12.1-standalone.zip",
+  "hash": "78b248331f7ad9a89ffdc6f14bd26e4e2268b9715518300c11d806a35d8bc34a",
   "depends": "nodejs-lts",
   "bin": "devcoach.cmd",
   "checkver": {
