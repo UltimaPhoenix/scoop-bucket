@@ -1,10 +1,10 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Learn from the code your AI writes: one short, local lesson on what you don't know yet.",
   "homepage": "https://ultimaphoenix.github.io/dev-coach/",
   "license": "AGPL-3.0-only",
-  "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v3.0.0/devcoach-3.0.0-standalone.zip",
-  "hash": "d8d4f92a6c22fcd178c45ddf6193c7db83284b789bd725a21fc2477281f491b1",
+  "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v3.0.1/devcoach-3.0.1-standalone.zip",
+  "hash": "19c7e09361322e02a6b6e9b63ed799078b1298e62f1dffd424405856a892a70a",
   "depends": "nodejs-lts",
   "bin": "devcoach.cmd",
   "checkver": {
